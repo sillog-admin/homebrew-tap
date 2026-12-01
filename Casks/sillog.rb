@@ -1,6 +1,6 @@
 cask "sillog" do
-  version "0.1.140,140"
-  sha256 "d332fb8438039447a908a2e40f96388b4fd1768f808c8067ce9eb63d7a52ea7d"
+  version "0.1.144,144"
+  sha256 "984a78a6e04f1c8e0fac82926b98acac7ac07fee7b092355102e4d865fdcdacb"
 
   url "https://github.com/sillog-admin/SILLOG/releases/download/v#{version.csv.first}-build.#{version.csv.second}/SILLOG.dmg"
   name "SILLOG"
